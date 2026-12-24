@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1041-robot-bounded-in-circle](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/1041-robot-bounded-in-circle) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0319-bulb-switcher) |
 | [4062-transform-array-using-pair-operations](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/4062-transform-array-using-pair-operations) |
 ## Backtracking
 |  |
