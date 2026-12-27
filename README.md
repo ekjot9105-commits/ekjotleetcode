@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0041-first-missing-positive) |
 | [0347-top-k-frequent-elements](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0041-first-missing-positive) |
 | [0347-top-k-frequent-elements](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/0347-top-k-frequent-elements) |
 | [1357-apply-discount-every-n-orders](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ekjot9105-commits/ekjotleetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
